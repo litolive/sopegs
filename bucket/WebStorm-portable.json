@@ -1,5 +1,5 @@
 {
-    "version": "2026.3.1-263.8311.213",
+    "version": "2026.3.2-263.9005.87",
     "description": "WebStorm. Cross-Platform, Smart JavaScript IDE by JetBrains.",
     "homepage": "https://www.jetbrains.com/webstorm/",
     "license": {
@@ -8,11 +8,11 @@
     },
     "changelog": "https://www.jetbrains.com/webstorm/whatsnew/",
     "url": [
-        "https://download.jetbrains.com/webstorm/WebStorm-2026.3.1.exe#/cosi.7z",
+        "https://download.jetbrains.com/webstorm/WebStorm-2026.3.2.exe#/cosi.7z",
         "https://raw.githubusercontent.com/litolive/sopegs/master/scripts/portable.ps1"
     ],
     "hash": [
-        "48551dc76a1b01903e9fadb0f079dbe82118b97bdc43c15b2a5fd27bcfaa2c09",
+        "1a2925b26a3ec473c9bf98d2b75ec217ad2484229b5af5cbcdfe2cc4295af749",
         "2255673952a7909596b8783f6e913d2301f91f0def0275fcfbc6371b0ca021f8"
     ],
     "extract_to": "IDE",
